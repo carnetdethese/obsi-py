@@ -1,0 +1,1 @@
+This project is meant to bridge the gap between Obsidian and Python, using the new Obsidian CLI!
